@@ -1,0 +1,426 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/*NAVBAR*/
+.navbar {
+    background-color: #161a23;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    color: white;
+    font-size: 30px;
+    font-weight: 900;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.navbar span {
+    color: #e63946;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.navbar ul li a {
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: 0.5s;
+}
+
+.navbar ul li a:hover {
+    color: #e63946;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 15px;
+    list-style-type: none;
+
+}
+.navbar button {
+    background-color: #e63946;
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: 400;
+    transition: 0.5s;
+}
+
+.navbar button:hover {
+    cursor: pointer;
+    background-color: red;
+}
+
+/*BANNER*/
+.banner {
+    background: linear-gradient(rgba(15, 17, 23, 0.75), rgba(15, 17, 23, 0.85)), url(./photo_2026-12-04_16-49-05.jpg);
+    height: 80vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    background-position: 100% 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+}
+
+.banner .container h1 {
+    color: white;
+    font-size: 50px;
+    font-weight: 900;
+    text-align: center;
+
+}
+
+.banner .container h1 span {
+    color: #e63946;
+    font-size: 50px;
+    font-weight: 900;
+}
+
+.banner .container p {
+    color: #cbd5e1;
+    text-align: center;
+    font-size: 20px;
+}
+
+.banner .container .btns {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.banner .container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.banner .container .btns .btn-l {
+    background-color: #e63946;
+    border: none;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: 600;
+    transition: 0.5s;
+}
+.banner .container .btns .btn-l:hover{
+    background-color: red;
+    cursor: pointer;
+}
+.banner .container .btns .btn-r {
+    background: transparent;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: 600;
+    border-color: white;
+    transition: 0.5s;
+}
+.banner .container .btns .btn-r:hover{
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+/*featured*/
+.featured h2 {
+    color: #ffffff;
+    font-weight: 900;
+
+}
+
+.featured p {
+    color: #94a3b8;
+    font-size: 15px;
+    
+}
+
+.featured .desc {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color:#0c0e14; ;
+    gap: 20px;
+    padding: 20px;
+}
+
+.featured .container {
+    background-color: #0c0e14;;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 40px 150px;
+    gap: 50px;
+}
+
+.featured .container .item img {
+    width: 100%;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.featured .container .item {
+    background-color: #1a1f2c;
+    color: white;
+    border: 20px 10px;
+    margin: 0 auto;
+    border-radius: 10px;
+    transition: 0.9s;
+}
+.featured .container .item:hover{
+translate: 0px -5px;
+border: 1px solid red;
+}
+
+.featured .container .item .desc {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 20px;
+    background-color: #1a1f2c;
+}
+
+.featured .container .item .desc2 {
+    background-color: #12151e;
+    border-radius: 5px;
+    padding: 10px 10px;
+    margin: 20px;
+}
+
+.featured .container .item .price {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 20px;
+    color: #e63946;
+    align-items: center;
+
+}
+
+.featured .container .item button {
+    background-color: #e63946;
+    border-radius: 5px;
+    padding: 10px 20px;
+    border: none;
+    color: white;
+    font-weight: 900;
+    transition: 0.5s;
+}
+.featured .container .item button:hover{
+    background-color: red;
+    cursor: pointer;
+}
+/*choose*/
+.choose {
+    background-color: #141720;
+    padding-top: 40px;
+    padding-bottom: 40px;
+
+}
+
+.choose .header {
+    font-size: 40px;
+    font-weight: 900;
+    color: white;
+    text-align: center;
+}
+
+.choose .content {
+    text-align: center;
+    color: gray;
+    font-size: 20px;
+    padding-inline: 5px 10px;
+}
+
+.choose .container {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    padding: 50px 150px;
+}
+
+.choose .container .item {
+    background-color: #1a1f2c;
+    display: flex;
+    flex-direction: column;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 30px;
+    padding: 30px 20px;
+}
+
+.choose .container .item .disc {
+    color: #94a3b8;
+    font-size: 14px;
+    text-align: center;
+}
+
+.choose .container .item .logo {
+    padding: 20px 10px 5px 5px;
+    font-size: 40px;
+}
+
+.choose .container .item h2 {
+    color: white;
+    padding: 0px 0px 10px;
+    text-align: center;
+
+}
+
+/*contacts*/
+.contacts {
+    background-color: #0c0e14;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 40px;
+}
+
+.contacts h1 {
+    font-weight: 900;
+    color: white;
+}
+
+.contacts p {
+    color: #94a3b8;
+    text-align: center;
+
+}
+
+.contacts form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: #1a1f2c;
+    padding: 35px;
+    width: 40%;
+    border-radius: 5px;
+}
+
+.contacts form .box-inp {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+}
+
+.contacts form .box-inp label {
+    color: #cbd5e1;
+
+}
+
+.contacts form .box-inp input {
+    background-color: #12151e;
+    border: 1px solid #333c4d;
+    padding: 15px;
+    border-radius: 3px;
+    outline: none;
+    color: white;
+}
+
+.contacts form .box-inp select {
+    background-color: #12151e;
+    border: 1px solid #333c4d;
+    padding: 15px;
+    border-radius: 3px;
+    outline: none;
+}
+
+.contacts form .box-inp textarea {
+    background-color: #12151e;
+    border: 1px solid #333c4d;
+    padding: 15px;
+    border-radius: 3px;
+    outline: none;
+    color: white;
+
+}
+
+.contacts form button {
+    background-color: #e63946;
+    color: #ffffff;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    transition: 0.5s;
+}
+.contacts form button:hover{
+    background-color: red;
+    cursor: pointer;
+}
+/*footer*/
+footer {
+    text-align: center;
+    padding: 30px 40px;
+    background-color: #0c0e14;
+    border-top: 1px solid #333c4d;
+}
+
+footer p {
+    color: #cbd5e1;
+
+}
+@media (max-width:900px) {
+    .featured .container {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 40px 20px;
+
+
+    }
+
+    .choose .container {
+        grid-template-columns: repeat(2, 1fr);
+                padding: 40px 20px;
+
+    }
+
+    .contacts form {
+        width: 100%;
+    }
+    
+
+}
+
+@media (max-width:500px) {
+    .featured .container {
+        grid-template-columns: repeat(1, 1fr);
+        padding: 40px 20px;
+
+
+    }
+
+    .choose .container {
+        grid-template-columns: repeat(1, 1fr);
+                padding: 40px 20px;
+
+    }
+
+    .contacts form {
+        width: 100%;
+    }
+
+
+}
